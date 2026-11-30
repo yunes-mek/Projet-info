@@ -42,3 +42,5 @@ int main() {
             printf("\nOption invalide\n");
         }
     }
+return 0;
+}
