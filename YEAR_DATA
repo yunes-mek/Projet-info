@@ -63,7 +63,7 @@ void menu(Stats tab[]){
 		printf("==== CRASH TECH ====\n");
 		printf("1.Consulter une année\n");
 		printf("0.Quitter\n");
-		printf("Votre choix\");
+		printf("Votre choix\n");
 		scanf("%d", &choix);
 		
 		if (choix == 1){
