@@ -30,6 +30,8 @@ MaillonAge *creer_maillon(unsigned char age)
     nouveau->pietons_femmes = 0;
 
     nouveau->suivant = NULL;
+    return nouveau;
+}
     
 void maj_compteurs_maillon(MaillonAge *m, int type, int genre) {
     m->total++;
@@ -125,6 +127,4 @@ int inserer_ou_maj_age(MaillonAge **tete, unsigned char age, int type, int genre
 
     maj_compteurs_maillon(cible, type, genre);
     return 0;
-}
-    return nouveau;
 }
