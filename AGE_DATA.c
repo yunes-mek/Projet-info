@@ -1,3 +1,6 @@
+#include <stdlib.h>
+#include "agedata.h"
+
 MaillonAge *creer_maillon(unsigned char age)
 {
     MaillonAge *nouveau;
