@@ -23,4 +23,8 @@ typedef struct MaillonAge {
     struct MaillonAge *suivant;     
 } MaillonAge;
 
+MaillonAge *creer_maillon(unsigned char age);
+int inserer_ou_maj_age(MaillonAge **tete, unsigned char age, int type, int genre);
+MaillonAge *rechercher_age(MaillonAge *tete, unsigned char age);
+
 #endif
