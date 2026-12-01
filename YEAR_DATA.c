@@ -1,15 +1,6 @@
 #include <stdlib.h>
 #include "year_data.h"
 
-
-typedef struct{
-  long accident;
-	long mort;
-	long indemne;
-	long grave;
-	long leger;
-}Stat;
-
 void initialiserTab(Stats stats[]){
 	for(int i = 0 ; i < 20 ; i++){
 		tab[i].accident = 0;
