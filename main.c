@@ -4,7 +4,7 @@
 #include "age_data"
 #include "crash_data"
 
-int main(int agrc,char *argv[]) {
+int main(char *argv[]) {
     while(1){
         if(strcmp(argv[1],"YEAR_DATA")==0){
             Year_data();
