@@ -1,46 +1,18 @@
 #include <stdio.h>
+#include <stdlib.h>
+#include "year_data"
+#include "age_data"
+#include "crash_data"
 
-int main(char *argv,char *argc) {
+int main(int agrc,char *argv[]) {
+    if(argc 
+    if(strcmp(argv[1],"YEAR_DATA")==0){ Year_data();
     
-    int choix;  
-    
-    
-    while(1) {
-      
-        printf("\n╔════════════════════╗\n");
-        printf("║  CRASH TEST        ║\n");
-        printf("╠════════════════════╣\n");
-        printf("║ 1. Year Data       ║\n");
-        printf("║ 2. Age Data        ║\n");
-        printf("║ 3. Crash Data      ║\n");
-        printf("║ 4. Quitter         ║\n");
-        printf("╚════════════════════╝\n");
-        printf("Choix: ");
-
-        
-        if (scanf("%d", &choix) != 1) {
-           viderTampon();  
-            printf("Veuillez entrer un chiffre valide.\n");
-            continue;       
-        }
         
         
-        if(choix == 1) {
-            YearData();  
-        }
-        else if(choix == 2) {
-           AgeData();      
-        }
-        else if(choix == 3) {
-            CrashData();      
-        }
-        else if(choix == 4) {
-            printf("\nAu revoir!\n");
-            break;           
-        }
+        
         else {
-            printf("\nOption invalide\n");
+            printf("\n Option invalide \n");
         }
-    }
 return 0;
 }
