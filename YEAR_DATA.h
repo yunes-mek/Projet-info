@@ -13,3 +13,5 @@ void initialiserTab(Stats stats[]);
 void lire_fichier( Stats tab[]);
 void afficher_stats(Stats tab[] , int annee);
 void menu(Stats tab[]);
+
+#endif
