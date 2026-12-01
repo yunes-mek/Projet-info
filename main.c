@@ -16,7 +16,7 @@ int main(char *argv[]) {
             Crash_data();
             break;
         }else{
-            printf("\n Option invalide \n");
+            printf("\n Erreur \n");
         }
     }
     return 0;
