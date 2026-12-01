@@ -18,5 +18,6 @@ int main(int agrc,char *argv[]) {
         }else{
             printf("\n Option invalide \n");
         }
-    }return 0;
+    }
+    return 0;
 }
