@@ -6,8 +6,7 @@ typedef struct{
 	long leger;
 }Stat;
 
-
-void afficher_stats(Stats tab[] , int annee);
-void lire_fichier( Stats tab[]);
 void initialiserTab(Stats stats[]);
+void lire_fichier( Stats tab[]);
+void afficher_stats(Stats tab[] , int annee);
 void menu(Stats tab[]);
