@@ -71,3 +71,14 @@ void menu(Stats tab[]){
 		}
 	}while(choix!= 0);
 }
+
+
+void Yeardata(){
+	
+	Stat tab[20];
+
+	initialiserTab(tab);
+	lire_fichier(tab);
+	menu(tab);
+	
+}
