@@ -6,4 +6,6 @@ typedef struct{
 	long leger;
 }Stat;
 
+
+void initialiserTab(Stats stats[]);
 void menu(Stats tab[]);
