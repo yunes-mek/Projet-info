@@ -5,3 +5,5 @@ typedef struct{
 	long grave;
 	long leger;
 }Stat;
+
+void menu(Stats tab[]);
