@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main() {
+int main(char *argv,char *argc) {
     
     int choix;  
     
