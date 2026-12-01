@@ -16,7 +16,7 @@ void initialiserTab(Stats stats[]){
 	}
 }
 
-void lire_ichier( Stats tab[]){
+void lire_fichier( Stats tab[]){
 	FILE *data= fopen("data.csv" , "r");
 	char ligne[1000];
 
