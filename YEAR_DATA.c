@@ -1,3 +1,7 @@
+#include <stdlib.h>
+#include "year_data.h"
+
+
 typedef struct{
   long accident;
 	long mort;
