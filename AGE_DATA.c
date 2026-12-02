@@ -131,3 +131,44 @@ int inserer_ou_maj_age(MaillonAge **tete, unsigned char age, int type, int genre
     maj_compteurs_maillon(cible, type, genre);
     return 0;
 }
+int valeur_filtree(int type, int genre, MaillonAge* m){
+    if(m==NULL){
+        return 0;
+    }
+    if (type==1){
+        if(genre==1){ return m->conudcteurs_hommes ; }
+        if(genre==2){ return m->conudcteurs_femmes ; }
+        return m->conducteurs ;
+    }
+    if (type==2){
+        if(genre==1){ return m->passagers_hommes ; }
+        if(genre==2){ return m->passagers_femmes ; }
+        return m->passagers ;
+    }
+    if (type==3){
+        if(genre==1){ return m->pietons_hommes ; }
+        if(genre==2){ return m->pietons_femmes ; }
+        return m->pietons ;
+    }
+    if (type==0){
+        if(genre==1){ return m->hommes ; }
+        if(genre==2){ return m->femmes ; }
+    }
+    return m->total
+}
+
+long somme_totale_filtree(MaillonAge *tete, int type, int genre){
+    long somme = 0;
+    MaillongAge *courant= tete ;
+    while(courant != NULL){
+        somme = somme + valeur_filtree(courant,type,genre);
+        courant = courant->suivant;
+    }
+    return somme;
+}
+
+void afficher_pyramide_age(MaillongAge *tete, int type, int genre){
+    int total = somme_totale_filtree(tete,type,genre);
+    if(tete == NULL || total == 0){ return ;}
+    
+}
