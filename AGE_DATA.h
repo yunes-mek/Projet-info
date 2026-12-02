@@ -29,6 +29,7 @@ MaillonAge *rechercher_age(MaillonAge *tete, unsigned char age);
 MaillonAge *inserer_age_trie(MaillonAge **tete, unsigned char age);
 int inserer_ou_maj_age(MaillonAge **tete, unsigned char age, int type, int genre);
 int valeur_filtree(int type, int genre, MaillonAge* m);
+long somme_totale_filtree(MaillonAge *tete, int type, int genre);
 
 
 #endif
