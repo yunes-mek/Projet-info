@@ -169,6 +169,17 @@ long somme_totale_filtree(MaillonAge *tete, int type, int genre){
 
 void afficher_pyramide_age(MaillongAge *tete, int type, int genre){
     int total = somme_totale_filtree(tete,type,genre);
-    if(tete == NULL || total == 0){ return ;}
+    if(tete == NULL || total == 0){
+        printf("erreur d'affichage");
+        return;
+    }
+    printf("pyramide des ages, somme total filtrée : %d",total);
+    MaillonAge* courant=tete;
+    while(courant!= NULL){
+    int val=valeur_filtree(type,genre,m);
+    float pourcentage = (val / total)*100
+    int ne=
     
 }
+    
+
