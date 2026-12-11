@@ -648,7 +648,7 @@ char *texte_type(int t) {
     return "inconnu";
 }
 
-#char *texte_genre(int g) {
+char *texte_genre(int g) {
     if (g == 1) { return "masculin"; }
     if (g == 2) { return "féminin"; }
     return "non renseigné";
