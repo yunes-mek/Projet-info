@@ -1,23 +1,23 @@
-exec: commun.o YEAR_DATA.o AGE_DATA.o CRASH_DATA.o main.o
-	gcc commun.o YEAR_DATA.o AGE_DATA.o CRASH_DATA.o main.o -o exec
+exec: commun.o year_data.o age_data.o crash_data.o main.o
+	gcc commun.o year_data.o age_data.o crash_data.o main.o -o exec
 
 
 commun.o : commun.c commun.h
 	gcc -c commun.c
 
 
-YEAR_DATA.o : YEAR_DATA.c YEAR_DATA.h commun.h
-	gcc -c YEAR_DATA.c
+YEAR_DATA.o : year_data.c year_data.h commun.h
+	gcc -c year_data.c
 
 
-AGE_DATA.o : AGE_DATA.c AGE_DATA.h commun.h
-	gcc -c AGE_DATA.c
+AGE_DATA.o : age_data.c age_data.h commun.h
+	gcc -c age_data.c
 
 
-CRASH_DATA.o : CRASH_DATA.c CRASH_DATA.h commun.h
-	gcc -c CRASH_DATA.c
+CRASH_DATA.o : crash_data.c crash_data.h commun.h
+	gcc -c crash_data.c
 
 
-main.o : main.c YEAR_DATA.h AGE_DATA.h CRASH_DATA.h
+main.o : main.c year_data.h age_data.h crash_data.h
 	gcc -c main.c
 
